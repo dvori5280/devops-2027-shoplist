@@ -123,4 +123,4 @@ echo 'export MSYS_NO_PATHCONV=1' >> ~/.bashrc
 
 ## עבודה עם Git בקורס
 
-עובדות רק על `main`: `git add`, `git commit` ו-`git push`. ה-push הולך לעותק שלכן (ה-fork), לא לריפו של המורה.
+עובדות רק על main`: `git add`, `git commit` ו-`git push`. ה-push הולך לעותק שלכן (ה-fork), לא לריפו של המורה.
